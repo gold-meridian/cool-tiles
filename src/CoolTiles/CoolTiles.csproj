@@ -1,0 +1,31 @@
+﻿<Project Sdk="Tomat.Terraria.ModLoader.Sdk">
+
+    <PropertyGroup>
+        <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+        <ResolveAssemblyWarnOrErrorOnTargetArchitectureMismatch>None</ResolveAssemblyWarnOrErrorOnTargetArchitectureMismatch>
+
+        <TmlBuildUseDefaultModImpl>true</TmlBuildUseDefaultModImpl>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Publicize Include="FNA" IncludeCompilerGeneratedMembers="false" IncludeVirtualMembers="false"/>
+    </ItemGroup>
+
+    <ItemGroup>
+        <Using Include="Microsoft.Xna.Framework"/>
+        <Using Include="Microsoft.Xna.Framework.Graphics"/>
+        <Using Include="Terraria"/>
+        <Using Include="Terraria.ModLoader"/>
+    </ItemGroup>
+
+    <ItemGroup>
+      <Reference Include="Daybreak">
+        <HintPath>lib\Daybreak.dll</HintPath>
+      </Reference>
+    </ItemGroup>
+
+    <ItemGroup>
+      <ClCompile Include="Assets\Shaders\Test.hlsl" />
+    </ItemGroup>
+    
+</Project>
